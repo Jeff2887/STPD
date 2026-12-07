@@ -74,7 +74,9 @@ sim_results <- foreach(
   .options.snow = opts,
   .packages = c("movMF")          
 ) %dopar% {
-  source('../main function/basic_function.R')
+  for (file in list.files("../main function", pattern = "\\.[Rr]$", full.names = TRUE)) {
+    source(file)
+  }
   list(sim_function(rep = i))
 }
 
@@ -369,7 +371,9 @@ sim_results <- foreach(
   .options.snow = opts,
   .packages = c("movMF")          
 ) %dopar% {
-  source('../main function/basic_function.R')
+  for (file in list.files("../main function", pattern = "\\.[Rr]$", full.names = TRUE)) {
+    source(file)
+  }
   list(sim_function(rep = i))
 }
 
@@ -666,7 +670,9 @@ sim_results <- foreach(
   .options.snow = opts,
   .packages = c("movMF")          
 ) %dopar% {
-  source('../main function/basic_function.R')
+  for (file in list.files("../main function", pattern = "\\.[Rr]$", full.names = TRUE)) {
+    source(file)
+  }
   list(sim_function(rep = i))
 }
 

@@ -14,11 +14,11 @@ To ensure full reproducibility of the results presented in the paper, please con
 ### Software Requirements
 The analysis was performed using **R version 4.5.1** and **Python 3.13.13**. The following R and Python packages and their specific versions are required to replicate the results:
 
-* **R Packages:** ggplot2 (version 3.5.2), plot3D (version 1.4.1), ggforce (version 0.5.0), patchwork (version 1.3.0), psych (version 2.5.3), osqp (version 0.6.3.3), transport (version 0.15-4), easyCODA (version 0.40.2), tidyr (version 1.3.1), movMF (version 0.2-9), trust (version 0.1-8), parallel (version 4.5.0), foreach (version 1.5.2), doSNOW (version 1.0.20), xtable (version 1.8-4).
+* **R Packages:** ggplot2 (version 3.5.2), plot3D (version 1.4.1), ggforce (version 0.5.0), patchwork (version 1.3.0), psych (version 2.5.3), osqp (version 0.6.3.3), transport (version 0.15-4), easyCODA (version 0.40.2), tidyr (version 1.3.1), movMF (version 0.2-9), trust (version 0.1-8), parallel (version 4.5.1), foreach (version 1.5.2), doSNOW (version 1.0.20), xtable (version 1.8-4).
 * **Python Packages:** Standard library modules for Python 3.13.13 --- copy, os, random, sys, time. Third-party packages --- numpy (version 2.4.4), pandas (version 3.0.2), torch (version 2.12.0), matplotlib (version 3.10.8), scipy (version 1.17.1).
 
 ### External Code
-Need download Python code for TimePFN from https://github.com/egetaga/TimePFN and put it in the folder named **TimePFN**
+Download [TimePFN](https://github.com/egetaga/TimePFN) and place it in a folder named `TimePFN` at the top level of the STPD repository, alongside the `simulation` folder.
 
 ### Code
 1. main function/AR_model.R --- basic R functions for spherical AR models
@@ -36,7 +36,7 @@ Need download Python code for TimePFN from https://github.com/egetaga/TimePFN an
 13. simulation/TimePFN_sim.ipynb --- Python functions to generate required TimePFN model results needed for Figures 4, S3, and S4.
 14. simulation/prediction_figure.R --- R functions to generate Figures 4, S3, and S4.
 15. simulation/estimation.R --- R functions to generate Tables S1, S2, and S3.
-16. real data analysis/real_data_engergy.R --- R functions to generate Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
+16. real data analysis/real_data_energy.R --- R functions to generate Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
 17. real data analysis/real_data_trip.R --- R functions to generate Figures 7, 8, S6, S7, S8, S9, and S10, and to generate required statistical model results needed for Figure S11.
 18. real data analysis/LSTM_real.ipynb --- Python functions to generate required LSTM model results needed for Figures S5 and S11.
 19. real data analysis/TimePFN_real.ipynb --- Python functions to generate required TimePFN model results needed for Figures S5 and S11.
@@ -64,7 +64,7 @@ Step 5. Run simulation/prediction_figure.R to reproduce Figures 4, S3, and S4.
 Step 1. Run simulation/estimation.R to reproduce Tables S1, S2, and S3. 
 
 ### Procedure to reproduce real data results
-Step 1. Run real data analysis/real_data_engergy.R to reproduce Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
+Step 1. Run real data analysis/real_data_energy.R to reproduce Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
 
 Step 2. Run real data analysis/real_data_trip.R to reproduce Figures 7, 8, S6, S7, S8, S9, and S10, and to generate required statistical model results needed for Figure S11.
 
