@@ -17,7 +17,8 @@ The analysis was performed using **R version 4.5.1** and **Python 3.13.13**. The
 * **R Packages:** ggplot2 (version 3.5.2), plot3D (version 1.4.1), ggforce (version 0.5.0), patchwork (version 1.3.0), psych (version 2.5.3), osqp (version 0.6.3.3), transport (version 0.15-4), easyCODA (version 0.40.2), tidyr (version 1.3.1), movMF (version 0.2-9), trust (version 0.1-8), parallel (version 4.5.0), foreach (version 1.5.2), doSNOW (version 1.0.20), xtable (version 1.8-4).
 * **Python Packages:** Standard library modules for Python 3.13.13 --- copy, os, random, sys, time. Third-party packages --- numpy (version 2.4.4), pandas (version 3.0.2), torch (version 2.12.0), matplotlib (version 3.10.8), scipy (version 1.17.1).
 
-
+### External Code
+Need download Python code for TimePFN from https://github.com/egetaga/TimePFN and put it in the folder named **TimePFN**
 
 ### Code
 1. main function/AR_model.R --- basic R functions for spherical AR models
@@ -28,24 +29,18 @@ The analysis was performed using **R version 4.5.1** and **Python 3.13.13**. The
 6. main function/sim_data_generation.R --- basic R functions for simulation data generation
 7. main function/sim_est_workflow.R --- basic R functions for simulation studies on estimation
 8. main function/sim_pred_workflow.R --- basic R functions for simulation studies on prediction
-
-
-
-
-
-9. TimePFN --- an empty folder, need download Python code for TimePFN from <https://github.com/egetaga/TimePFN> and put it in the folder
-10. figure/visual_plot.R --- R functions to generate Figures 1, 2, 3, and S1.
-11. simulation/prediction.R --- R functions to generate required statistical model results needed for Figures 4, S3, and S4.
-12. simulation/python_data_generation.R --- R functions to generate required data for neural network results needed for Figures 4, S3, and S4.
-13. simulation/LSTM_sim.ipynb --- Python functions to generate required LSTM model results needed for Figures 4, S3, and S4.
-14. simulation/TimePFN_sim.ipynb --- Python functions to generate required TimePFN model results needed for Figures 4, S3, and S4.
-15. simulation/prediction_figure.R --- R functions to generate Figures 4, S3, and S4.
-16. simulation/estimation.R --- R functions to generate Tables S1, S2, and S3.
-17. real data analysis/real_data_engergy.R --- R functions to generate Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
-18. real data analysis/real_data_trip.R --- R functions to generate Figures 7, 8, S6, S7, S8, S9, and S10, and to generate required statistical model results needed for Figure S11.
-19. real data analysis/LSTM_real.ipynb --- Python functions to generate required LSTM model results needed for Figures S5 and S11.
-20. real data analysis/TimePFN_real.ipynb --- Python functions to generate required TimePFN model results needed for Figures S5 and S11.
-21. real data analysis/prediction_figure.R --- R functions to generate Figures S5 and S11.
+9. figure/visual_plot.R --- R functions to generate Figures 1, 2, 3, and S1.
+10. simulation/prediction.R --- R functions to generate required statistical model results needed for Figures 4, S3, and S4.
+11. simulation/python_data_generation.R --- R functions to generate required data for neural network results needed for Figures 4, S3, and S4.
+12. simulation/LSTM_sim.ipynb --- Python functions to generate required LSTM model results needed for Figures 4, S3, and S4.
+13. simulation/TimePFN_sim.ipynb --- Python functions to generate required TimePFN model results needed for Figures 4, S3, and S4.
+14. simulation/prediction_figure.R --- R functions to generate Figures 4, S3, and S4.
+15. simulation/estimation.R --- R functions to generate Tables S1, S2, and S3.
+16. real data analysis/real_data_engergy.R --- R functions to generate Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
+17. real data analysis/real_data_trip.R --- R functions to generate Figures 7, 8, S6, S7, S8, S9, and S10, and to generate required statistical model results needed for Figure S11.
+18. real data analysis/LSTM_real.ipynb --- Python functions to generate required LSTM model results needed for Figures S5 and S11.
+19. real data analysis/TimePFN_real.ipynb --- Python functions to generate required TimePFN model results needed for Figures S5 and S11.
+20. real data analysis/prediction_figure.R --- R functions to generate Figures S5 and S11.
 
 ### Data
 1. real data analysis/dataset/US_energy.csv --- US energy generation composition dataset downloaded from <https://www.eia.gov/electricity/data/browser/>. For details, see Section 6.1 of the paper.

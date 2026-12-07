@@ -38,7 +38,7 @@ If box above is checked and if no simulated/synthetic data files are provided by
 ## Abstract
 
 Datasets used in the real data analysis in the paper 'Spherically Embedded Time Series with Unknown Trend and Periodic Components', covering U.S. energy generational compositional time series and distributional time series from the New York City City bike sharing system. The two datasets are available in the 
-Github repository <https://github.com/d5rhtkp4kc-alt/STPD/tree/main/real%20data/dataset>. The sources of each dataset are explicitly mentioned in the paper and are as follows: <https://www.eia.gov/electricity/data/browser/> (U.S. energy generational data) and <https://citibikenyc.com/system-data> (New York City City bike sharing system data).
+Github repository <https://github.com/Jeff2887/STPD/tree/main/real%20data%20analysis/dataset>. The sources of each dataset are explicitly mentioned in the paper and are as follows: <https://www.eia.gov/electricity/data/browser/> (U.S. energy generational data) and <https://citibikenyc.com/system-data> (New York City City bike sharing system data).
 
 ## Availability
 
@@ -93,11 +93,11 @@ A data dictionary provides information that allows users to understand the meani
 
 - [ ] Provided by authors in the following file(s): 
 - [ ] Data file(s) is (are) self-describing (e.g., netCDF, HDF5, Zarr files)
-- [x] Available at the following URL: <https://github.com/d5rhtkp4kc-alt/STPD/tree/main/real%20data/dataset>
+- [x] Available at the following URL: <https://github.com/Jeff2887/STPD/tree/main/real%20data%20analysis/dataset>
 
 ### Additional Information (optional)
 
-The folder 'real data/dataset' contains two datasets: US_energy.csv and trip.csv.
+The folder 'real data analysis/dataset' contains two datasets: US_energy.csv and trip.csv.
 
 1. US_energy.csv --- US energy generation composition dataset downloaded from <https://www.eia.gov/electricity/data/browser/>. For details, see Section 6.1 of the paper.
 
@@ -108,7 +108,7 @@ The folder 'real data/dataset' contains two datasets: US_energy.csv and trip.csv
 
 ## Abstract
 
-Code to reproduce all the numerical results in the paper 'Spherically Embedded Time Series with Unknown Trend and Periodic Components', available in the GitHub repository: <https://github.com/d5rhtkp4kc-alt/STPD>. It also contains Python code for TimePFN downloaded from <https://github.com/egetaga/TimePFN>.
+Code to reproduce all the numerical results in the paper 'Spherically Embedded Time Series with Unknown Trend and Periodic Components', available in the GitHub repository: <https://github.com/Jeff2887/STPD>. 
 
 ## Description
 
@@ -266,15 +266,15 @@ Step 1. Run simulation/estimation.R to reproduce Tables S1, S2, and S3.
 
 **Procedure to reproduce real data results**
 
-Step 1. Run real data/real_data_engergy.R to reproduce Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
+Step 1. Run real data analysis/real_data_engergy.R to reproduce Figures 5, 6, and S2, and to generate required statistical model results needed for Figure S5.
 
-Step 2. Run real data/real_data_trip.R to reproduce Figures 7, 8, S6, S7, S8, S9, and S10, and to generate required statistical model results needed for Figure S11.
+Step 2. Run real data analysis/real_data_trip.R to reproduce Figures 7, 8, S6, S7, S8, S9, and S10, and to generate required statistical model results needed for Figure S11.
 
-Step 3. Run real data/LSTM_real.ipynb to generate required LSTM model results needed for Figures S5 and S11.
+Step 3. Run real data analysis/LSTM_real.ipynb to generate required LSTM model results needed for Figures S5 and S11.
 
-Step 4. Run real data/TimePFN_real.ipynb to generate required TimePFN model results needed for Figures S5 and S11.
+Step 4. Run real data analysis/TimePFN_real.ipynb to generate required TimePFN model results needed for Figures S5 and S11.
 
-Step 5. Run real data/prediction_figure.R to reproduce Figures S5 and S11.
+Step 5. Run real data analysis/prediction_figure.R to reproduce Figures S5 and S11.
 
 ### Expected run-time
 
