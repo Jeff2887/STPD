@@ -21,14 +21,14 @@ The analysis was performed using **R version 4.5.1** and **Python 3.13.13**. The
 Download [TimePFN](https://github.com/egetaga/TimePFN) and place it in a folder named `TimePFN` at the top level of the STPD repository, alongside the `simulation` folder.
 
 ### Code
-1. main function/AR_model.R --- basic R functions for spherical AR models.
-2. main function/Frechet_regression.R --- basic R functions for the global and local Fréchet regression from <https://github.com/functionaldata/tFrechet>, modified to contain the rolling-window-based bandwidth selection.
-3. main function/optimal_transport.R --- basic R functions for optimal transport used for the removal operation.
-4. main function/period_est.R --- basic R functions for period estimation.
-5. main function/prediction.R --- basic R functions for prediction.
-6. main function/sim_data_generation.R --- basic R functions for simulation data generation.
-7. main function/sim_est_workflow.R --- basic R functions for simulation studies on estimation.
-8. main function/sim_pred_workflow.R --- basic R functions for simulation studies on prediction.
+1. main function/AR_model.R --- basic R functions for spherical AR models
+2. main function/Frechet_regression.R --- basic R functions for the global and local Fréchet regression from <https://github.com/functionaldata/tFrechet>, modified to contain the rolling-window-based bandwidth selection
+3. main function/optimal_transport.R --- basic R functions for optimal transport used for the removal operation
+4. main function/period_est.R --- basic R functions for period estimation
+5. main function/prediction.R --- basic R functions for prediction
+6. main function/sim_data_generation.R --- basic R functions for simulation data generation
+7. main function/sim_est_workflow.R --- basic R functions for simulation studies on estimation
+8. main function/sim_pred_workflow.R --- basic R functions for simulation studies on prediction
 9. figure/visual_plot.R --- R functions to generate Figures 1, 2, 3, and S1.
 10. simulation/prediction.R --- R functions to generate required statistical model results needed for Figures 4, S3, and S4.
 11. simulation/python_data_generation.R --- R functions to generate required data for neural network results needed for Figures 4, S3, and S4.

@@ -147,7 +147,6 @@ plot_function <- function(matrix_input, select.ind, title.input='', y.title='',l
                  ticktype = "detailed",
                  zlim = c(0, 0.08),
                  clim = c(0, 0.08),
-                 # REMOVED main = title.input from here
                  xlab = "Time (Hour of Day)", 
                  ylab = "Observation", 
                  zlab = "")

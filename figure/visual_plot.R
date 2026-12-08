@@ -1,5 +1,5 @@
 ## Description: figures not based on simulation results or real data analysis results
-## reproduce Figures 4, S3, and S4.
+## Reproduces Figures 1, 2, 3, and S1.
 
 library(movMF)
 library(ggplot2)

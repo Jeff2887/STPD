@@ -64,7 +64,6 @@ df_lstm$angle[df_lstm$method_type == "AR Models and TimePFN"] <- NA
 
 # Plot 1 (AR Methods)
 p1 <- ggplot(df_ar, aes(x = index, y = angle, color = group, shape = group, linetype = group)) +
-  # Added na.rm = TRUE so R doesn't warn you about the missing NA values we just created
   geom_point(size = 1.5, fill = NA, stroke = 1, na.rm = TRUE) + 
   geom_line(na.rm = TRUE) +
   labs(title = "AR Models and TimePFN", x = "Number of Steps Ahead", y = "Prediction Error") +
@@ -113,24 +112,24 @@ ggplot(df, aes(x = index, y = angle, color = group, shape = group, linetype = gr
     "SAR"   = "#009E73",  
     "DSAR"  = "#56B4E9", 
     "TPSAR" = "#D55E00",
-    "LSTM-S" = "#CC79A7", # Added: Purplish pink
-    "LSTM-P" = "#0072B2",  # Added: Dark blue
+    "LSTM-S" = "#CC79A7", # Purplish pink
+    "LSTM-P" = "#0072B2",  # Dark blue
     "TimePFN" = "#E69F00"
   )) +
   scale_linetype_manual(values = c(
     "SAR"   = "dashed",  
     "DSAR"  = "dotted", 
     "TPSAR" = "solid",
-    "LSTM-S" = "dotdash", # Added: Dot-dash line
-    "LSTM-P" = "longdash", # Added: Long dashed line
+    "LSTM-S" = "dotdash", # Dot-dash line
+    "LSTM-P" = "longdash", # Long dashed line
     "TimePFN" = "twodash"
   )) +
   scale_shape_manual(values = c(
     "SAR"   = 24, # Triangle point up
     "DSAR"  = 22, # Square
     "TPSAR" = 21, # Circle
-    "LSTM-S" = 23, # Added: Diamond
-    "LSTM-P" = 25,  # Added: Triangle point down
+    "LSTM-S" = 23, # Diamond
+    "LSTM-P" = 25,  # Triangle point down
     "TimePFN" = 8
   )) +
   scale_x_continuous(limits = c(1, ncol(prediction_error_matrix))) + 
